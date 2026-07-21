@@ -1,22 +1,13 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App";
+import { NotesProvider } from "./context/NotesContext";
 
-createRoot(document.getElementById('root')).render(
+createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <App />
+    <NotesProvider>
+      <App />
+    </NotesProvider>
   </StrictMode>
-)
-/*
- NoteForm.jsx
-│   ├── NoteCard.jsx
-│   ├── NotesGrid.jsx
-│   ├── SearchBar.jsx
-│   ├── FilterBar.jsx
-│   ├── ColorPicker.jsx
-│   ├── BulkActions.jsx
-│   ├── ArchiveSection.jsx
-│   ├── EmptyState.jsx
-│   └── Loading.jsx
- */
+);

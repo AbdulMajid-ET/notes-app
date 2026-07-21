@@ -19,6 +19,12 @@ function NoteForm({ onSubmit, editingNote }) {
       setContent(editingNote.content);
       setColor(editingNote.color);
       setTags(editingNote.tags.join(", "));
+    } else {
+      setTitle("");
+      setContent("");
+      setColor(COLORS[0]);
+      setTags("");
+      setErrors({});
     }
   }, [editingNote]);
 

@@ -3,7 +3,6 @@ function NoteCard({
   onDelete,
   onEdit,
   onArchive,
-  onPin,
   isSelected,
   onSelect,
 }) {
@@ -33,10 +32,6 @@ function NoteCard({
           onChange={() => onSelect(note.id)}
           className="h-5 w-5 cursor-pointer accent-blue-600"
         />
-
-        {note.pinned && (
-          <span className="rounded-full bg-yellow-100 px-3 py-1 text-sm font-semibold text-yellow-700">📌 Pinned</span>
-        )}
       </div>
 
       {/* Title */}
@@ -100,13 +95,7 @@ function NoteCard({
         >
           {note.archived ? "Unarchive" : "Archive"}
         </button>
-
-        <button
-          onClick={() => onPin(note.id)}
-          className="rounded-lg bg-yellow-500 px-4 py-2 font-medium text-white transition hover:bg-yellow-600"
-        >
-          {note.pinned ? "Unpin" : "Pin"}
-        </button>
+        
       </div>
     </div>
   );

@@ -5,7 +5,6 @@ function ArchiveSection({
   onDelete,
   onEdit,
   onArchive,
-  onPin,
   selectedNotes,
   onSelect,
 }) {
@@ -24,7 +23,6 @@ function ArchiveSection({
         onDelete={onDelete}
         onEdit={onEdit}
         onArchive={onArchive}
-        onPin={onPin}
         selectedNotes={selectedNotes}
         onSelect={onSelect}
       />

@@ -6,7 +6,6 @@ function NotesGrid({
   onDelete,
   onEdit,
   onArchive,
-  onPin,
   selectedNotes,
   onSelect,
 }) {
@@ -34,7 +33,6 @@ function NotesGrid({
           onDelete={onDelete}
           onEdit={onEdit}
           onArchive={onArchive}
-          onPin={onPin}
           isSelected={selectedNotes.includes(note.id)}
           onSelect={onSelect}
         />
