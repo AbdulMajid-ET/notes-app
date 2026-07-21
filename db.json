@@ -1,25 +1,4 @@
 {
-  "notes": [
-    {
-      "title": "React",
-      "content": "React is a Java Script Library for building interactive use interfaces",
-      "color": "bg-green-200",
-      "tags": [],
-      "archived": false,
-      "createdAt": "2026-07-21T15:04:26.766Z",
-      "updatedAt": "2026-07-21T15:14:41.252Z",
-      "id": "v5aFWaFhSBU"
-    },
-    {
-      "title": "Bread",
-      "content": "Bread and Jam",
-      "color": "bg-pink-200",
-      "tags": [],
-      "archived": false,
-      "createdAt": "2026-07-21T15:13:51.578Z",
-      "updatedAt": "2026-07-21T15:14:05.207Z",
-      "id": "LYshxP7rXyI"
-    }
-  ],
+  "notes": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

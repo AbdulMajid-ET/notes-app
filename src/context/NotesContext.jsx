@@ -1,5 +1,6 @@
 import { createContext, useEffect, useState } from "react";
 import api from "../services/api";
+import { toast } from "react-toastify";
 
 export const NotesContext = createContext();
 
@@ -35,9 +36,11 @@ export function NotesProvider({ children }) {
     api
       .post("/notes", note)
       .then(() => {
+        toast.success("Note created successfully!");
         fetchNotes();
-      })
+        })
       .catch(() => {
+        toast.error("Failed to create note");
         setError("Failed to create note");
       })
       .finally(() => {
@@ -51,9 +54,11 @@ export function NotesProvider({ children }) {
     api
       .put(`/notes/${id}`, updatedNote)
       .then(() => {
+        toast.success("Note updated successfully!");
         fetchNotes();
-      })
+        })
       .catch(() => {
+        toast.error("Failed to update note");
         setError("Failed to update note");
       })
       .finally(() => {
@@ -67,9 +72,11 @@ export function NotesProvider({ children }) {
     api
       .delete(`/notes/${id}`)
       .then(() => {
+        toast.success("Note deleted successfully!");
         fetchNotes();
-      })
+        })
       .catch(() => {
+        toast.error("Failed to delete note");
         setError("Failed to delete note");
       })
       .finally(() => {
@@ -88,9 +95,16 @@ export function NotesProvider({ children }) {
         updatedAt: new Date().toISOString(),
       })
       .then(() => {
+        toast.success(
+            note.archived
+            ? "Note unarchived!"
+            : "Note archived!"
+        );
+
         fetchNotes();
-      })
+        })
       .catch(() => {
+        toast.error("Failed to archive note");
         setError("Failed to archive note");
       })
       .finally(() => {
